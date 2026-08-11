@@ -1,0 +1,6 @@
+{
+  "name": "近在咫尺",
+  "description": "专为质感异地情侣打造的微信小程序式陪伴空间。包含双人地图共享、私人放映室、同桌背单词与互动游戏、悄悄话日记相册及触感想念互动。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
